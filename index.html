@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nice scan.</title>
+<meta name="description" content="You scanned a QR code off a demo video of Spelunkr for Apple TV, an unofficial app made by a viewer.">
+<meta name="robots" content="noindex">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 24px; background: #120c24; color: #efeaff;
+    font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  .static {
+    position: fixed; inset: 0; z-index: -1; opacity: .08;
+    background-image: repeating-radial-gradient(circle at 17% 32%, #fff 0 1px, transparent 1px 3px),
+                      repeating-radial-gradient(circle at 71% 64%, #fff 0 1px, transparent 1px 4px);
+  }
+  .card {
+    width: 100%; max-width: 460px; background: #fff; color: #1a1230;
+    border-radius: 18px; padding: 28px 24px 24px; box-shadow: 0 20px 60px rgba(0,0,0,.45);
+  }
+  .ch { font: 700 13px/1 ui-monospace, Menlo, monospace; letter-spacing: .12em; color: #7d6fb8; margin-bottom: 14px; }
+  h1 { margin: 0 0 12px; font-size: 34px; line-height: 1.1; letter-spacing: -.01em; }
+  p { margin: 0 0 14px; }
+  .small { font-size: 15px; color: #4c4370; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .btn {
+    display: inline-block; padding: 11px 16px; border-radius: 10px; font-weight: 700; text-decoration: none;
+    background: #1a1230; color: #ffd84a;
+  }
+  .btn.soon { background: #ece8f7; color: #7d6fb8; cursor: default; }
+</style>
+</head>
+<body>
+<div class="static" aria-hidden="true"></div>
+<main class="card">
+  <div class="ch">CH 00 · YOU FOUND IT</div>
+  <h1>Nice scan.</h1>
+  <p>On a real TV, this code opens a page on your phone so you can type a search or a chat message instead of pecking at letters with the remote. You scanned it off a demo video, so you landed here instead.</p>
+  <p class="small">Spelunkr for Apple TV is an unofficial app made by a viewer, not by Spelunkr.</p>
+  <div class="buttons">
+    <a class="btn" href="https://spelunkr.tv">Watch Spelunkr</a>
+    <span class="btn soon">Get the app (soon)</span>
+  </div>
+</main>
+</body>
+</html>
